@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+artifacts/
+image_downloads/
+*.7z
+*.7z.*
+*.tsv
+*.lineidx
+*.json
+.DS_Store
+.env

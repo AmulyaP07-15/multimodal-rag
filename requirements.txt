@@ -1,0 +1,9 @@
+numpy
+faiss-cpu
+open_clip_torch
+torch
+pillow
+anthropic            # API VLM generator + LLM-as-judge (swappable)
+sentence-transformers
+rank-bm25
+google-genai        # Gemini vision generator (free tier)
